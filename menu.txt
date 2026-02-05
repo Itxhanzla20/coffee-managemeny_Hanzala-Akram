@@ -1,0 +1,100 @@
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+,0.00,0
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Vareesha ki coffee,15.00,20
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+,0.00,0
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Vareesha ki coffee,15.00,20
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
+Macchiato,2.80,7
+Cortado,3.30,9
+Affogato,4.00,4
+Irish Coffee,4.50,6
+Espresso,2.50,10
+Latte,3.00,15
+Cappuccino,3.50,8
+Americano,2.00,12
+Mocha,3.80,5
+Flat White,3.20,10
